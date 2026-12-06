@@ -12,7 +12,6 @@ output across frames using majority voting.
 ![Dataset](https://img.shields.io/badge/Dataset-Roboflow-6706CE)
 ![Package Manager](https://img.shields.io/badge/Package%20Manager-uv-DE5FE9?logo=uv&logoColor=white)
 
-
 <p align="left">
   <img src="image/output.png" width="900" alt="Output example">
 </p>

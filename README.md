@@ -56,7 +56,7 @@ Automatic-Number-Plate-Recognition/
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/Automatic-Number-Plate-Recognition.git
+git clone https://github.com/radwaelreedy/Automatic-Number-Plate-Recognition-.git
 cd Automatic-Number-Plate-Recognition
 uv sync
 ```

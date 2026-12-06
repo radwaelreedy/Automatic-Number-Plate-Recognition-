@@ -28,7 +28,7 @@ output across frames using majority voting.
 
 ## How It Works
 
-<p align="center">
+<p align="left">
   <img src="image/diagram.png" width="500" alt="How it works">
 </p>
 
